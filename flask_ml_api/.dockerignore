@@ -1,0 +1,12 @@
+__pycache__
+*.py[cod]
+*.pyo
+.git
+.gitignore
+.venv
+venv
+.env
+*.md
+.idea
+.vscode
+*.log

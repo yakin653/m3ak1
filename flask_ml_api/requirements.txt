@@ -1,0 +1,12 @@
+# API
+flask>=3.0.0,<4
+gunicorn>=22.0.0,<24
+
+# Données / ML
+numpy>=1.26.0,<3
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Modèles Keras / TensorFlow (CPU — suffisant pour la plupart des déploiements cloud)
+# Pour alléger le build Docker, commentez la ligne suivante si vous n'utilisez que du sklearn.
+tensorflow-cpu>=2.15.0,<2.19.0

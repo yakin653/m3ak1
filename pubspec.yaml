@@ -1,0 +1,76 @@
+name: m3ak
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # iOS style icons
+  cupertino_icons: ^1.0.8
+
+  # 🌐 Appels API
+  dio: ^5.3.2
+  retrofit: ^4.0.1
+
+  # 📦 Sérialisation JSON
+  json_annotation: ^4.8.1
+
+  # 💾 Stockage local
+  shared_preferences: ^2.2.1
+
+  # 📷 Caméra & ML (pas google_ml_kit : dépendances manifest incompatibles AGP 8+ ; APIs ciblées ci‑dessous)
+  camera: ^0.10.5
+  google_mlkit_face_detection: ^0.9.0
+  tflite_flutter: ^0.11.0
+  image: ^4.2.0
+  path_provider: ^2.1.2
+
+  # 📳 Vibrations (>=3 : embedding v2, compatible AGP récent)
+  vibration: ^3.1.0
+
+  # 🧠 Gestion d'état
+  provider: ^6.0.5
+
+  # 🎬 Animations
+  lottie: ^2.6.0
+
+  # Polices Google
+  google_fonts: ^6.1.0
+
+  # Permissions
+  permission_handler: ^11.0.1
+  flutter_tts: ^4.0.2
+  video_player: ^2.9.2
+  speech_to_text: ^7.0.0
+  google_mlkit_pose_detection: ^0.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0  # 👈 Changé de 6.0.0 à 3.0.0 (plus stable)
+
+  # 🔧 Génération de code - VERSIONS STABLES
+  build_runner: ^2.4.6
+  json_serializable: ^6.7.1
+  retrofit_generator: 7.0.6  # 👈 Version 7.0.6 au lieu de 7.0.8 (plus stable)
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/videos/
+    - assets/models/
+
+  fonts:                    # ← Ajoute cette section
+    - family: NotoSansSymbols2
+      fonts:
+        - asset: assets/fonts/NotoSansSymbols2-Regular.ttf
